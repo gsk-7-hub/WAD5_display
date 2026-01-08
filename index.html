@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<head>
+    <title>Time-Based Greeting</title>
+</head>
+<body>
+<h1 id="greeting"></h1> 
+ 
+<script> 
+    var hour = new Date().getHours(); 
+    var msg; 
+ 
+    if (hour >= 5 && hour < 12) { 
+        msg = "Good Morning!"; 
+    } else if (hour >= 12 && hour < 17) { 
+        msg = "Good Afternoon!"; 
+    } else { 
+        msg = "Good Evening!"; 
+    } 
+    document.getElementById("greeting").innerText = msg; 
+</script> 
+ 
+</body> 
+</html>
